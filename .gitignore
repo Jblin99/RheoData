@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# PyInstaller build output
+build/
+dist/
+*.spec
+
+# IDE / OS
+.vscode/
+.idea/
+.spyproject/
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# MATLAB
+*.asv
+*.mat
+
+# Measurement data and exported figures (keep the repository code-only)
+data/
+*.tri
+*.csv
+*.svg
+*.png
+*.pdf
+*.eps
+*.tif
