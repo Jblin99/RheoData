@@ -51,7 +51,14 @@ COLUMNS: dict[str, tuple[str, str, str, float]] = {
     "signal/noise [-]": ("Signal / noise", r"S/N", "none", 1.0),
     "angle correction [rad]": ("Angle correction", r"\theta_c", "angle", 1.0),
     "step": ("Step number", r"\rm step", "none", 1.0),
-    # --- TA Instruments TRIOS quantities ---------------------------------
+    # --- Rheonova oscillation (easyRheo) ---------------------------------
+    "imposed frequency [Hz]": ("Imposed frequency", r"f_0", "frequency", 1.0),
+    "imposed displacement amplitude [rad]": ("Imposed displacement amplitude",
+                                             r"\theta_{0,\rm set}", "angle", 1.0),
+    "motor amplitude [rad]": ("Motor oscillation amplitude", r"\theta_{m,0}", "angle", 1.0),
+    "sensor amplitude [rad]": ("Torque-sensor oscillation amplitude", r"\theta_{s,0}",
+                               "angle", 1.0),
+    # --- TA Instruments TRIOS quantities (also Rheonova oscillation) ------
     "point [-]": ("Point number", r"n", "none", 1.0),
     "strain [%]": ("Strain", r"\gamma", "strain", 1e-2),
     "normal force [N]": ("Normal force", r"F_N", "normal force", 1.0),
